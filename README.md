@@ -1,12 +1,12 @@
-<!-- Top Classic Executive Banner -->
+<!-- Top Executive Banner (Fixed & Ultra-Reliable) -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:111827,100:0F766E&height=180&section=header&text=Md.%20Jubayer%20Islam&fontSize=44&fontColor=38BDF8&animation=fadeIn&fontAlignY=42&desc=Full%20Stack%20Software%20Engineer%20%E2%80%A2%20MERN%20%26%20Next.js&descAlignY=68&descSize=16&descColor=E2E8F0" alt="Banner"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:111827,100:0F766E&height=210&section=header&text=Md.%20Jubayer%20Islam&fontSize=44&fontColor=38BDF8&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%7C%20MERN%20%26%20Next.js&descAlignY=60&descSize=16&descColor=E2E8F0" alt="Md. Jubayer Islam Banner"/>
 </div>
 
 <!-- Dynamic Typing & Quick Status Badges -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Architecting+Scalable+Full-Stack+Web+Applications;MERN+Stack+%26+Next.js+Ecosystem+Specialist;Crafting+Pixel-Perfect+UI+%26+High-Performance+APIs;Turning+Complex+Ideas+Into+Clean+Digital+Products" alt="Typing SVG" />
-  <br/>
+  <br/><br/>
 
   <!-- Status & Profile Badges -->
   <a href="https://linkedin.com/in/md-jubayer-29157a3b5">
@@ -20,7 +20,7 @@
 
 <br/>
 
-<!-- Classic Executive Summary + Live Developer Code Card (Zero Broken Images!) -->
+<!-- Classic Executive Summary + Live Developer Code Card -->
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -41,18 +41,18 @@
     </td>
     <td width="42%" valign="middle">
       <pre lang="javascript">
-const developer = {
+const engineer = {
   name: "Md. Jubayer Islam",
-  role: "Full Stack Engineer",
+  role: "Full Stack Software Engineer",
   location: "Dhaka, Bangladesh",
   stack: {
     frontend: ["React", "Next.js", "Tailwind"],
     backend: ["Node.js", "Express", "REST API"],
     database: ["MongoDB", "Firebase"],
-    tools: ["Git", "GitHub", "Vercel", "Postman"]
+    devops: ["Git", "GitHub", "Vercel", "Postman"]
   },
-  architecture: "Clean & Scalable",
-  openToWork: true
+  principles: ["Clean Code", "Scalability", "UX"],
+  openToOpportunities: true
 };
       </pre>
     </td>
@@ -64,6 +64,7 @@ const developer = {
 <!-- Core Technical Arsenal -->
 <div align="center">
   <h2>🛠️ Technical Arsenal & Ecosystem</h2>
+  <p>Modern technologies and tools I use to architect production-grade software</p>
 </div>
 
 <table align="center" width="100%">
@@ -111,7 +112,13 @@ const developer = {
         A modern, high-conversion e-commerce web application engineered with seamless product discovery, dynamic cart & checkout flow, secure authentication, and an intuitive user interface.
       </p>
       <p>
-        <b>Tech Highlights:</b> <code>React / Next.js</code> • <code>Tailwind CSS</code> • <code>Node.js</code> • <code>MongoDB</code> • <code>Vercel Cloud</code>
+        <b>Key Engineering Highlights:</b>
+        <br/>
+        • Responsive storefront with optimized product filtering and smooth cart state management.<br/>
+        • Scalable backend API integration and cloud deployment on Vercel for ultra-fast load times.
+      </p>
+      <p>
+        <b>Tech Stack:</b> <code>React / Next.js</code> • <code>Tailwind CSS</code> • <code>Node.js</code> • <code>Express.js</code> • <code>MongoDB</code> • <code>Vercel</code>
       </p>
       <a href="https://ecommerce-amar-shop-pearl.vercel.app/" target="_blank">
         <img src="https://img.shields.io/badge/🌐_Live_Application-Visit_Amar_Shop-0F766E?style=for-the-badge" alt="Live Demo" />
@@ -125,15 +132,16 @@ const developer = {
 
 <br/>
 
-<!-- Engineering Capabilities Matrix -->
-<h2>💼 Core Competencies</h2>
+<!-- Engineering Capabilities & Workflow -->
+<h2>💼 Core Competencies & Engineering Workflow</h2>
 
 | Domain | Engineering Deliverables |
 | :--- | :--- |
-| **Full-Stack Web Apps** | Scalable, end-to-end MERN applications with clean modular architecture. |
+| **Full-Stack Web Apps** | End-to-end MERN applications with clean, modular, and maintainable code architecture. |
 | **Frontend Architecture** | Fast, SEO-friendly interfaces with Next.js, React, and modern state management. |
 | **API & Database Design** | Structured MongoDB schemas, aggregation pipelines, and secure Express REST APIs. |
 | **Admin & Analytics Panels** | Role-based dashboards with real-time CRUD operations, filtering, and data visualization. |
+| **Performance & Deployment** | CI/CD workflows via GitHub & Vercel, asset optimization, and cross-browser responsiveness. |
 
 <br/>
 
@@ -149,6 +157,8 @@ const developer = {
   <img src="https://streak-stats.demolab.com?user=jubayerislamxubo&theme=tokyonight&hide_border=true&background=0B0F19&ring=38BDF8&fire=10B981&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
+<br/>
+
 <div align="center">
   <img src="https://ghchart.rshah.org/38BDF8/jubayerislamxubo" width="95%" alt="Contribution Graph" />
 </div>
@@ -158,7 +168,7 @@ const developer = {
 <!-- Call to Action & Connect -->
 <div align="center">
   <h2>🤝 Let's Build Something Extraordinary</h2>
-  <p>Looking for a dedicated Full Stack Developer for your team or next project? Let's connect!</p>
+  <p>Looking for a dedicated Full Stack Software Engineer for your team or next project? Let's connect!</p>
 
   <a href="mailto:mdjubayerislamjubo60@gmail.com">
     <img src="https://img.shields.io/badge/Email-mdjubayerislamjubo60@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -175,5 +185,5 @@ const developer = {
 
 <!-- Classic Footer Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,50:111827,100:0B0F19&height=80&section=footer&text=Crafted%20with%20Precision%20%E2%80%A2%20Md.%20Jubayer%20Islam&fontSize=14&fontColor=94A3B8&fontAlignY=55" alt="Footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:111827,100:0B0F19&height=100&section=footer&text=Crafted%20with%20Precision%20%7C%20Md.%20Jubayer%20Islam&fontSize=14&fontColor=94A3B8&fontAlignY=65" alt="Footer"/>
 </div>
