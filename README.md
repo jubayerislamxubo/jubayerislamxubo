@@ -5,9 +5,7 @@
 
 <!-- Dynamic Typing & Quick Status Badges -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Architecting+Scalable+Full-Stack+Web+Applications;MERN+Stack+%26+Next.js+Ecosystem+Specialist;Crafting+Pixel-Perfect+UI+%26+High-Performance+APIs;Turning+Complex+Ideas+Into+Clean+Digital+Products" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Architecting+Scalable+Full-Stack+Web+Applications;MERN+Stack+%26+Next.js+Ecosystem+Specialist;Crafting+Pixel-Perfect+UI+%26+High-Performance+APIs;Turning+Complex+Ideas+Into+Clean+Digital+Products" alt="Typing SVG" />
   <br/>
 
   <!-- Status & Profile Badges -->
@@ -41,7 +39,7 @@
       </ul>
     </td>
     <td width="37%" align="center" valign="middle">
-      <img src="https://camo.githubusercontent.com/2366b34bb903c09617990fb5fff4622f3e941349e846ddb7e73df872a9121233/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966" width="100%" style="border-radius: 12px;" alt="Coding Workspace"/>
+      <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" alt="Coding Workspace"/>
     </td>
   </tr>
 </table>
@@ -137,7 +135,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jubayerislamxubo&bg_color=0B0F19&color=38BDF8&line=10B981&point=FFFFFF&area=true&hide_border=true" width="96%" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/38BDF8/jubayerislamxubo" width="95%" alt="Contribution Graph" />
 </div>
 
 <br/>
