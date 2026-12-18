@@ -20,26 +20,27 @@
 
 <br/>
 
-<!-- Executive Summary / About Me -->
+<!-- Executive Summary / About Me (Auto-Playing Dark SVG + Executive Bio) -->
 <table>
   <tr>
-    <td width="63%" valign="top">
+    <td width="60%" valign="top">
       <h3>⚡ Engineering Profile</h3>
       <p>
-        I am a results-driven <b>Full Stack MERN Developer</b> specializing in building end-to-end, production-ready web applications. From designing intuitive, responsive user interfaces in <b>React & Next.js</b> to architecting secure, scalable REST APIs with <b>Node.js, Express & MongoDB</b>, I focus on clean code, performance optimization, and exceptional user experience.
+        I am a results-driven <b>Full Stack Software Engineer (MERN)</b> focused on architecting scalable, high-performance web applications from concept to cloud deployment. I bridge the gap between sleek, accessible frontends in <b>React & Next.js</b> and resilient, secure backend APIs in <b>Node.js, Express & MongoDB</b>.
       </p>
       <blockquote>
-        💡 <i>"Great software isn't just about writing code that works—it's about engineering solutions that scale, perform, and delight users."</i>
+        💡 <i>"Clean architecture, predictable state, and scalable APIs—engineering software built to perform and last."</i>
       </blockquote>
       <ul>
-        <li>🚀 <b>Primary Stack:</b> MongoDB, Express.js, React.js, Next.js, Node.js</li>
-        <li>🎯 <b>Current Focus:</b> Full-Stack SaaS Architecture, E-Commerce Systems & Admin Dashboards</li>
-        <li>🔐 <b>Security & Auth:</b> JWT, Firebase Auth, Role-Based Access Control (RBAC)</li>
-        <li>🌍 <b>Location:</b> Dhaka, Bangladesh (Available for Remote & On-site Roles)</li>
+        <li>🏗️ <b>Core Architecture:</b> End-to-End MERN Stack & Next.js Full-Stack Systems</li>
+        <li>⚡ <b>Engineering Focus:</b> High-Conversion E-Commerce, SaaS Platforms & Admin Dashboards</li>
+        <li>🔐 <b>Security & Auth:</b> JWT, Firebase Authentication, Role-Based Access Control (RBAC)</li>
+        <li>🌐 <b>Availability:</b> Open to Full-Time Roles, Remote Engineering & Freelance Projects</li>
+        <li>📍 <b>Base:</b> Dhaka, Bangladesh</li>
       </ul>
     </td>
-    <td width="37%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" alt="Coding Workspace"/>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/developer-coding.svg" width="100%" alt="Auto-Playing Developer Animation"/>
     </td>
   </tr>
 </table>
