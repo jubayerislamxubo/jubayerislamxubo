@@ -1,136 +1,166 @@
-<!-- Header Banner -->
+<!-- Top Animated Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Md.%20Jubayer%20Islam&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20MERN%20Developer%20|%20Turning%20Ideas%20Into%20Scalable%20Web%20Solutions&descAlignY=58&descSize=16" alt="Header Banner"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0B0F19,50:111827,100:0F766E&height=220&section=header&text=Md.%20Jubayer%20Islam&fontSize=46&fontColor=38BDF8&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20(MERN%20%7C%20Next.js)&descAlignY=62&descSize=17&descColor=E2E8F0" alt="Banner"/>
 </div>
 
-<!-- Typing Animation & Profile Views -->
+<!-- Dynamic Typing & Quick Status Badges -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38B2AC&center=true&vCenter=true&multiline=false&width=700&lines=Hi+There!+I'm+Md.+Jubayer+Islam+%F0%9F%91%8B;Full+Stack+Web+Developer+(MERN+Stack);Next.js+%26+React.js+Frontend+Specialist;Node.js+%26+Express.js+Backend+Architect;Building+Clean,+Modern+%26+Scalable+Apps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Architecting+Scalable+Full-Stack+Web+Applications;MERN+Stack+%26+Next.js+Ecosystem+Specialist;Crafting+Pixel-Perfect+UI+%26+High-Performance+APIs;Turning+Complex+Ideas+Into+Clean+Digital+Products" alt="Typing SVG" />
   </a>
   <br/>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+
+  <!-- Status & Profile Badges -->
   <a href="https://linkedin.com/in/md-jubayer-29157a3b5">
-    <img src="https://img.shields.io/badge/Open%20to%20Work-Available-brightgreen?style=flat-square" alt="Open to Work" />
+    <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Work" />
   </a>
+  <a href="https://ecommerce-amar-shop-pearl.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Demo-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=jubayerislamxubo&label=PROFILE+VIEWS&color=1E293B&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br/>
 
-<!-- About Me Section with Side GIF -->
+<!-- Executive Summary / About Me -->
 <table>
   <tr>
-    <td width="62%" valign="top">
-      <h3>👨‍💻 About Me</h3>
+    <td width="63%" valign="top">
+      <h3>⚡ Engineering Profile</h3>
       <p>
-        I am a passionate <b>Full Stack MERN Developer</b> dedicated to crafting seamless, responsive, and high-performance web applications. I love bridging the gap between elegant user interfaces and robust backend architectures to solve real-world problems.
+        I am a results-driven <b>Full Stack MERN Developer</b> specializing in building end-to-end, production-ready web applications. From designing intuitive, responsive user interfaces in <b>React & Next.js</b> to architecting secure, scalable REST APIs with <b>Node.js, Express & MongoDB</b>, I focus on clean code, performance optimization, and exceptional user experience.
       </p>
+      <blockquote>
+        💡 <i>"Great software isn't just about writing code that works—it's about engineering solutions that scale, perform, and delight users."</i>
+      </blockquote>
       <ul>
-        <li>🔭 <b>Current Focus:</b> Building scalable full-stack apps with <b>Next.js, React & Node.js</b></li>
-        <li>🌱 <b>Exploring:</b> Advanced Backend Optimization, Cloud Deployment & Modern UI/UX</li>
-        <li>⚡ <b>Core Strength:</b> Clean code architecture, RESTful APIs, and secure authentication</li>
-        <li>🤝 <b>Collaboration:</b> Open to freelance projects, internships, and full-time roles</li>
-        <li>📫 <b>Reach me at:</b> <a href="mailto:mdjubayerislamjubo60@gmail.com">mdjubayerislamjubo60@gmail.com</a></li>
+        <li>🚀 <b>Primary Stack:</b> MongoDB, Express.js, React.js, Next.js, Node.js</li>
+        <li>🎯 <b>Current Focus:</b> Full-Stack SaaS Architecture, E-Commerce Systems & Admin Dashboards</li>
+        <li>🔐 <b>Security & Auth:</b> JWT, Firebase Auth, Role-Based Access Control (RBAC)</li>
+        <li>🌍 <b>Location:</b> Dhaka, Bangladesh (Available for Remote & On-site Roles)</li>
       </ul>
     </td>
-    <td width="38%" align="center">
-      <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="100%" alt="Developer Coding GIF"/>
+    <td width="37%" align="center" valign="middle">
+      <img src="https://camo.githubusercontent.com/2366b34bb903c09617990fb5fff4622f3e941349e846ddb7e73df872a9121233/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966" width="100%" style="border-radius: 12px;" alt="Coding Workspace"/>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<!-- Tech Stack Section -->
+<!-- Core Technical Arsenal -->
 <div align="center">
-  <h2>🛠️ Tech Stack & Tools</h2>
-  <p>Technologies I use to bring ideas to life</p>
+  <h2>🛠️ Technical Arsenal & Ecosystem</h2>
 </div>
 
 <table align="center" width="100%">
+  <thead>
+    <tr>
+      <th align="center" width="33%">🎨 Frontend Engineering</th>
+      <th align="center" width="33%">⚙️ Backend & Database</th>
+      <th align="center" width="33%">☁️ DevOps, Auth & Tools</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <br/>
+        <img src="https://skillicons.dev/icons?i=react,nextjs,js,html,css,tailwind,bootstrap&perline=4" alt="Frontend" />
+        <br/><br/>
+        <sub><b>React • Next.js • Tailwind CSS • Responsive UI</b></sub>
+      </td>
+      <td align="center">
+        <br/>
+        <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&perline=4" alt="Backend" />
+        <br/><br/>
+        <sub><b>Node.js • Express • MongoDB • REST APIs</b></sub>
+      </td>
+      <td align="center">
+        <br/>
+        <img src="https://skillicons.dev/icons?i=git,github,vercel,postman,figma,vscode&perline=3" alt="Tools" />
+        <br/><br/>
+        <sub><b>Git • GitHub • Vercel • Postman • Figma</b></sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<br/>
+
+<!-- Featured Project Showcase -->
+<h2>🏆 Featured Production Project</h2>
+
+<table>
   <tr>
-    <td align="center" width="33%">
-      <h4>🎨 Frontend</h4>
-      <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&perline=4" alt="Frontend Icons" />
-    </td>
-    <td align="center" width="33%">
-      <h4>⚙️ Backend & Database</h4>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&perline=4" alt="Backend Icons" />
-    </td>
-    <td align="center" width="33%">
-      <h4>🚀 Tools & Deployment</h4>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel&perline=4" alt="Tools Icons" />
+    <td width="100%">
+      <h3>🛒 Amar Shop — Full-Stack E-Commerce Platform</h3>
+      <p>
+        A modern, high-conversion e-commerce web application engineered with seamless product discovery, dynamic cart & checkout flow, secure authentication, and an intuitive user interface.
+      </p>
+      <p>
+        <b>Tech Highlights:</b> <code>React / Next.js</code> • <code>Tailwind CSS</code> • <code>Node.js</code> • <code>MongoDB</code> • <code>Vercel Cloud</code>
+      </p>
+      <a href="https://ecommerce-amar-shop-pearl.vercel.app/" target="_blank">
+        <img src="https://img.shields.io/badge/🌐_Live_Application-Visit_Amar_Shop-0F766E?style=for-the-badge" alt="Live Demo" />
+      </a>
+      <a href="https://github.com/jubayerislamxubo" target="_blank">
+        <img src="https://img.shields.io/badge/📂_Source_Code-Explore_Repositories-1E293B?style=for-the-badge&logo=github" alt="Source Code" />
+      </a>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<!-- Core Services / What I Do -->
-## 🚀 What I Bring to the Table
+<!-- Engineering Capabilities Matrix -->
+<h2>💼 Core Competencies</h2>
 
-| Area | Key Capabilities |
+| Domain | Engineering Deliverables |
 | :--- | :--- |
-| **🌐 Full Stack Development** | End-to-end MERN stack applications with seamless frontend-to-backend integration. |
-| **🎨 Modern UI/UX Design** | Pixel-perfect, mobile-first responsive interfaces using React, Next.js & Tailwind CSS. |
-| **🔐 Secure Backend & APIs** | Scalable RESTful APIs, JWT/Firebase authentication, and role-based access control. |
-| **🛒 E-Commerce & Dashboards** | Feature-rich online stores, payment gateway integration, and dynamic admin panels. |
+| **Full-Stack Web Apps** | Scalable, end-to-end MERN applications with clean modular architecture. |
+| **Frontend Architecture** | Fast, SEO-friendly interfaces with Next.js, React, and modern state management. |
+| **API & Database Design** | Structured MongoDB schemas, aggregation pipelines, and secure Express REST APIs. |
+| **Admin & Analytics Panels** | Role-based dashboards with real-time CRUD operations, filtering, and data visualization. |
 
 <br/>
 
-<!-- Featured Project Highlight -->
-## 🌟 Featured Project
+<!-- GitHub Metrics & Activity -->
+<h2>📊 GitHub Telemetry & Analytics</h2>
 
 <div align="center">
-  <a href="https://ecommerce-amar-shop-pearl.vercel.app/">
-    <img src="https://img.shields.io/badge/🛒_Amar_Shop-Live_E--Commerce_Platform-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Amar Shop Live" />
-  </a>
-  <p><i>A full-featured modern e-commerce web application built with responsive UI, product management, and smooth user experience.</i></p>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=jubayerislamxubo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0B0F19&title_color=38BDF8&icon_color=10B981&text_color=E2E8F0" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jubayerislamxubo&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B0F19&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=jubayerislamxubo&theme=tokyonight&hide_border=true&background=0B0F19&ring=38BDF8&fire=10B981&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jubayerislamxubo&bg_color=0B0F19&color=38BDF8&line=10B981&point=FFFFFF&area=true&hide_border=true" width="96%" alt="Contribution Graph" />
 </div>
 
 <br/>
 
-<!-- GitHub Analytics -->
-## 📊 GitHub Analytics
-
+<!-- Call to Action & Connect -->
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<!-- Contribution Activity Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="95%" alt="Contribution Graph" />
-</div>
-
-<br/>
-
-<!-- Connect With Me -->
-<div align="center">
-  <h2>🤝 Let's Connect & Build Something Great!</h2>
-  <p>Feel free to reach out for collaborations, opportunities, or just a friendly tech chat.</p>
+  <h2>🤝 Let's Build Something Extraordinary</h2>
+  <p>Looking for a dedicated Full Stack Developer for your team or next project? Let's connect!</p>
 
   <a href="mailto:mdjubayerislamjubo60@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-mdjubayerislamjubo60@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://linkedin.com/in/md-jubayer-29157a3b5" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect_Professionally-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://ecommerce-amar-shop-pearl.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Live_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/YOUR_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/Portfolio-View_Live_Work-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </div>
+
+<br/>
 
 <!-- Footer Wave -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" alt="Footer Banner"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0F766E,50:111827,100:0B0F19&height=110&section=footer" alt="Footer"/>
 </div>
