@@ -6,16 +6,19 @@
 <!-- Dynamic Typing & Quick Status Badges -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Architecting+Scalable+Full-Stack+Web+Applications;MERN+Stack+%26+Next.js+Ecosystem+Specialist;Crafting+Pixel-Perfect+UI+%26+High-Performance+APIs;Turning+Complex+Ideas+Into+Clean+Digital+Products" alt="Typing SVG" />
-  <br/>
+  <br/><br/>
 
   <!-- Status & Profile Badges -->
-  <a href="https://linkedin.com/in/md-jubayer-29157a3b5">
+  <a href="https://linkedin.com/in/md-jubayer-29157a3b5" target="_blank">
     <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Work" />
   </a>
-  <a href="https://ecommerce-amar-shop-pearl.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Demo-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://portfolio-jse5.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Website-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=jubayerislamxubo&label=PROFILE+VIEWS&color=1E293B&style=for-the-badge" alt="Profile Views" />
+  <a href="mailto:mdjubayerislamjubo60@gmail.com">
+    <img src="https://img.shields.io/badge/Contact-Hire_Me-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire Me" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=jubayerislamxubo&label=PROFILE+VIEWS&color=0F172A&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br/>
@@ -23,22 +26,23 @@
 <!-- Executive Summary / About Me -->
 <table>
   <tr>
-    <td width="63%" valign="top">
+    <td width="62%" valign="top">
       <h3>⚡ Engineering Profile</h3>
       <p>
-        I am a results-driven <b>Full Stack MERN Developer</b> specializing in building end-to-end, production-ready web applications. From designing intuitive, responsive user interfaces in <b>React & Next.js</b> to architecting secure, scalable REST APIs with <b>Node.js, Express & MongoDB</b>, I focus on clean code, performance optimization, and exceptional user experience.
+        I am a results-driven <b>Full Stack Software Engineer (MERN)</b> specializing in architecting end-to-end, production-ready web applications. From designing intuitive, responsive user interfaces in <b>React & Next.js</b> to building secure, scalable REST APIs with <b>Node.js, Express & MongoDB</b>, I focus on clean code, performance optimization, and seamless user experience.
       </p>
       <blockquote>
         💡 <i>"Great software isn't just about writing code that works—it's about engineering solutions that scale, perform, and delight users."</i>
       </blockquote>
       <ul>
-        <li>🚀 <b>Primary Stack:</b> MongoDB, Express.js, React.js, Next.js, Node.js</li>
-        <li>🎯 <b>Current Focus:</b> Full-Stack SaaS Architecture, E-Commerce Systems & Admin Dashboards</li>
-        <li>🔐 <b>Security & Auth:</b> JWT, Firebase Auth, Role-Based Access Control (RBAC)</li>
-        <li>🌍 <b>Location:</b> Dhaka, Bangladesh (Available for Remote & On-site Roles)</li>
+        <li>🚀 <b>Core Stack:</b> MongoDB, Express.js, React.js, Next.js, Node.js</li>
+        <li>🎯 <b>Engineering Focus:</b> Scalable SaaS Platforms, E-Commerce Systems & Admin Dashboards</li>
+        <li>🔐 <b>Security & Auth:</b> JWT, Firebase Authentication, Role-Based Access Control (RBAC)</li>
+        <li>🌐 <b>Availability:</b> Open to Full-Time Roles, Remote Engineering & Freelance Projects</li>
+        <li>📍 <b>Location:</b> Dhaka, Bangladesh</li>
       </ul>
     </td>
-    <td width="37%" align="center" valign="middle">
+    <td width="38%" align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" alt="Coding Workspace"/>
     </td>
   </tr>
@@ -49,6 +53,7 @@
 <!-- Core Technical Arsenal -->
 <div align="center">
   <h2>🛠️ Technical Arsenal & Ecosystem</h2>
+  <p>Modern technologies and tools I use to build production-grade applications</p>
 </div>
 
 <table align="center" width="100%">
@@ -85,80 +90,54 @@
 
 <br/>
 
-<!-- Featured Project Showcase -->
-<h2>🏆 Featured Production Project</h2>
+<!-- Featured Production Projects -->
+<h2>🏆 Featured Production Projects</h2>
 
-<table>
+<table width="100%">
   <tr>
-    <td width="100%">
-      <h3>🛒 Amar Shop — Full-Stack E-Commerce Platform</h3>
+    <td width="50%" valign="top">
+      <h3>🛒 Amar Shop — Full-Stack E-Commerce</h3>
       <p>
-        A modern, high-conversion e-commerce web application engineered with seamless product discovery, dynamic cart & checkout flow, secure authentication, and an intuitive user interface.
+        A modern, high-conversion e-commerce platform engineered with seamless product discovery, dynamic filtering, smooth cart & checkout flow, and secure authentication.
       </p>
       <p>
-        <b>Tech Highlights:</b> <code>React / Next.js</code> • <code>Tailwind CSS</code> • <code>Node.js</code> • <code>MongoDB</code> • <code>Vercel Cloud</code>
+        <b>Tech Stack:</b> <code>React</code> • <code>Next.js</code> • <code>Tailwind CSS</code> • <code>Node.js</code> • <code>MongoDB</code>
       </p>
       <a href="https://ecommerce-amar-shop-pearl.vercel.app/" target="_blank">
-        <img src="https://img.shields.io/badge/🌐_Live_Application-Visit_Amar_Shop-0F766E?style=for-the-badge" alt="Live Demo" />
+        <img src="https://img.shields.io/badge/🌐_Live_Application-Amar_Shop-0F766E?style=for-the-badge" alt="Amar Shop Live Demo" />
       </a>
-      <a href="https://github.com/jubayerislamxubo" target="_blank">
-        <img src="https://img.shields.io/badge/📂_Source_Code-Explore_Repositories-1E293B?style=for-the-badge&logo=github" alt="Source Code" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>💼 Personal Developer Portfolio</h3>
+      <p>
+        An interactive, responsive personal portfolio website designed to showcase full-stack engineering projects, technical skills, and direct client or recruiter collaboration.
+      </p>
+      <p>
+        <b>Tech Stack:</b> <code>React</code> • <code>Tailwind CSS</code> • <code>Modern UI/UX</code> • <code>Vercel Cloud</code>
+      </p>
+      <a href="https://portfolio-jse5.vercel.app/" target="_blank">
+        <img src="https://img.shields.io/badge/🚀_Live_Website-View_Portfolio-0284C7?style=for-the-badge" alt="Portfolio Live" />
       </a>
     </td>
   </tr>
 </table>
 
-<br/>
-
-<!-- Engineering Capabilities Matrix -->
-<h2>💼 Core Competencies</h2>
-
-| Domain | Engineering Deliverables |
-| :--- | :--- |
-| **Full-Stack Web Apps** | Scalable, end-to-end MERN applications with clean modular architecture. |
-| **Frontend Architecture** | Fast, SEO-friendly interfaces with Next.js, React, and modern state management. |
-| **API & Database Design** | Structured MongoDB schemas, aggregation pipelines, and secure Express REST APIs. |
-| **Admin & Analytics Panels** | Role-based dashboards with real-time CRUD operations, filtering, and data visualization. |
-
-<br/>
-
-<!-- GitHub Metrics & Activity -->
-<h2>📊 GitHub Telemetry & Analytics</h2>
-
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=jubayerislamxubo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0B0F19&title_color=38BDF8&icon_color=10B981&text_color=E2E8F0" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jubayerislamxubo&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B0F19&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=jubayerislamxubo&theme=tokyonight&hide_border=true&background=0B0F19&ring=38BDF8&fire=10B981&currStreakLabel=38BDF8" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/38BDF8/jubayerislamxubo" width="95%" alt="Contribution Graph" />
-</div>
-
-<br/>
-
-<!-- Call to Action & Connect -->
-<div align="center">
-  <h2>🤝 Let's Build Something Extraordinary</h2>
-  <p>Looking for a dedicated Full Stack Developer for your team or next project? Let's connect!</p>
-
-  <a href="mailto:mdjubayerislamjubo60@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mdjubayerislamjubo60@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/md-jubayer-29157a3b5" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect_Professionally-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://ecommerce-amar-shop-pearl.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-View_Live_Work-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://github.com/jubayerislamxubo?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/📂_Explore_All_Repositories_on_GitHub-1E293B?style=for-the-badge&logo=github" alt="Source Code" />
   </a>
 </div>
 
 <br/>
 
-<!-- Footer Wave -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0F766E,50:111827,100:0B0F19&height=110&section=footer" alt="Footer"/>
-</div>
+<!-- Full-Stack Engineering Architecture -->
+<h2>📐 Full-Stack Engineering Architecture</h2>
+
+```text
+┌──────────────────────┐      REST / JSON      ┌───────────────────────┐      Mongoose / ODM      ┌──────────────────────┐
+│   Client Interface   │ ◄───────────────────► │   API & Server Layer  │ ◄──────────────────────► │    Database Layer    │
+│  React / Next.js UI  │    JWT / Auth Guard   │  Node.js & Express.js │    Indexed Queries       │  MongoDB / Firebase  │
+└──────────────────────┘                       └───────────────────────┘                          └──────────────────────┘
+           │                                               │                                                 │
+           ▼                                               ▼                                                 ▼
+   Responsive & SEO UI                            Modular Controllers                               Scalable Data Models
