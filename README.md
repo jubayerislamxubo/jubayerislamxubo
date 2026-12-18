@@ -1,11 +1,11 @@
-<!-- Top Animated Banner -->
+<!-- Top Classic Executive Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0B0F19,50:111827,100:0F766E&height=220&section=header&text=Md.%20Jubayer%20Islam&fontSize=46&fontColor=38BDF8&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20(MERN%20%7C%20Next.js)&descAlignY=62&descSize=17&descColor=E2E8F0" alt="Banner"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,50:111827,100:0F766E&height=180&section=header&text=Md.%20Jubayer%20Islam&fontSize=44&fontColor=38BDF8&animation=fadeIn&fontAlignY=42&desc=Full%20Stack%20Software%20Engineer%20%E2%80%A2%20MERN%20%26%20Next.js&descAlignY=68&descSize=16&descColor=E2E8F0" alt="Banner"/>
 </div>
 
 <!-- Dynamic Typing & Quick Status Badges -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Architecting+Scalable+Full-Stack+Web+Applications;MERN+Stack+%26+Next.js+Ecosystem+Specialist;Crafting+Pixel-Perfect+UI+%26+High-Performance+APIs;Turning+Complex+Ideas+Into+Clean+Digital+Products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Architecting+Scalable+Full-Stack+Web+Applications;MERN+Stack+%26+Next.js+Ecosystem+Specialist;Crafting+Pixel-Perfect+UI+%26+High-Performance+APIs;Turning+Complex+Ideas+Into+Clean+Digital+Products" alt="Typing SVG" />
   <br/>
 
   <!-- Status & Profile Badges -->
@@ -20,10 +20,10 @@
 
 <br/>
 
-<!-- Executive Summary / About Me (Auto-Playing Dark SVG + Executive Bio) -->
+<!-- Classic Executive Summary + Live Developer Code Card (Zero Broken Images!) -->
 <table>
   <tr>
-    <td width="60%" valign="top">
+    <td width="58%" valign="top">
       <h3>⚡ Engineering Profile</h3>
       <p>
         I am a results-driven <b>Full Stack Software Engineer (MERN)</b> focused on architecting scalable, high-performance web applications from concept to cloud deployment. I bridge the gap between sleek, accessible frontends in <b>React & Next.js</b> and resilient, secure backend APIs in <b>Node.js, Express & MongoDB</b>.
@@ -33,14 +33,28 @@
       </blockquote>
       <ul>
         <li>🏗️ <b>Core Architecture:</b> End-to-End MERN Stack & Next.js Full-Stack Systems</li>
-        <li>⚡ <b>Engineering Focus:</b> High-Conversion E-Commerce, SaaS Platforms & Admin Dashboards</li>
-        <li>🔐 <b>Security & Auth:</b> JWT, Firebase Authentication, Role-Based Access Control (RBAC)</li>
-        <li>🌐 <b>Availability:</b> Open to Full-Time Roles, Remote Engineering & Freelance Projects</li>
-        <li>📍 <b>Base:</b> Dhaka, Bangladesh</li>
+        <li>⚡ <b>Engineering Focus:</b> High-Conversion E-Commerce, SaaS & Admin Dashboards</li>
+        <li>🔐 <b>Security & Auth:</b> JWT, Firebase Authentication, Role-Based Access Control</li>
+        <li>🌐 <b>Availability:</b> Open to Full-Time Roles, Remote & Freelance Projects</li>
+        <li>📍 <b>Location:</b> Dhaka, Bangladesh</li>
       </ul>
     </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/developer-coding.svg" width="100%" alt="Auto-Playing Developer Animation"/>
+    <td width="42%" valign="middle">
+      <pre lang="javascript">
+const developer = {
+  name: "Md. Jubayer Islam",
+  role: "Full Stack Engineer",
+  location: "Dhaka, Bangladesh",
+  stack: {
+    frontend: ["React", "Next.js", "Tailwind"],
+    backend: ["Node.js", "Express", "REST API"],
+    database: ["MongoDB", "Firebase"],
+    tools: ["Git", "GitHub", "Vercel", "Postman"]
+  },
+  architecture: "Clean & Scalable",
+  openToWork: true
+};
+      </pre>
     </td>
   </tr>
 </table>
@@ -159,7 +173,7 @@
 
 <br/>
 
-<!-- Footer Wave -->
+<!-- Classic Footer Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0F766E,50:111827,100:0B0F19&height=110&section=footer" alt="Footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,50:111827,100:0B0F19&height=80&section=footer&text=Crafted%20with%20Precision%20%E2%80%A2%20Md.%20Jubayer%20Islam&fontSize=14&fontColor=94A3B8&fontAlignY=55" alt="Footer"/>
 </div>
